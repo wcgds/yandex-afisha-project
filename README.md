@@ -32,9 +32,8 @@
 
 1\. Установить зависимости:
 
-&#x20;  `pip install -r requirements.txt`
+&#x20; `pip install -r requirements.txt`
 
 2\. Запустить Jupyter Notebook
 
 3\. Открыть `Z\_proj\_2\_v0.ipynb`
-
